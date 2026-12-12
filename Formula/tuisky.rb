@@ -10,7 +10,6 @@ class Tuisky < Formula
     sha256 "0f458c17ca13d4c3a81b3be3370cc0ac221eac68fd25989537d746e62f21b0ee"
   end
 
-  version "1.0.0"
   license "MIT"
 
   def install
