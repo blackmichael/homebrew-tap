@@ -1,6 +1,6 @@
 cask "tunage" do
-  version "0.0.2"
-  sha256 "4f2c7679bdd444e91eaeb405dad4729b6669cabed7c45735f0f1dd8f448eda1f"
+  version "0.0.3"
+  sha256 "c4d2242be077ac845935c0776c344b13026ea9ea096c5fa4b67acfd44d0bd845"
 
   url "https://github.com/blackmichael/tunage/releases/download/v#{version}/Tunage.zip"
   name "Tunage"
